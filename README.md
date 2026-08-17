@@ -73,6 +73,6 @@ Travel Agents and Online Travel Agencies (TA/TO) serve as the primary volume eng
 
 💼 Let's connect!
 
-📬 [E-mail](mailto:ifeagwabasil@gmail.com) · [LinkedIn](https://www.linkedin.com/in/Basil-Michael-Ifeagwa) · [X](https://x.com/VLogicBoard)
+📬 [E-mail](mailto:ifeagwabasil@gmail.com) · [LinkedIn](https://www.linkedin.com/in/Basil-Michael-Ifeagwa) · [X](https://x.com/BasilMichael_)
 
 </div>
